@@ -1,0 +1,19 @@
+{
+  "name": "image-processor",
+  "private": true,
+  "version": "1.2.3",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "check": "tsc -p tsconfig.tests.json",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@visuallyjs/browser-ui": "^1.2.3"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "vite": "^7.1.7"
+  }
+}
